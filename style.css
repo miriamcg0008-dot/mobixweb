@@ -1,11 +1,316 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>Myfiles/Mobile/Light_theme/icon/file_type/etc</title>
-    <g id="Myfiles/Mobile/Light_theme/icon/file_type/etc" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="File_type/folder-Copy">
-            <path d="M31.7831824,4.21678768 C29.5918473,2.15689841 26.6003857,0.988259233 23.2992381,0.551146122 C20.1465495,0.133310051 18.0000274,0.236204374 18.0000274,0.236204374 C18.0000274,0.236204374 15.8530047,0.133310051 12.7003161,0.551146122 C9.39916852,0.988259233 6.40795727,2.15689841 4.21712285,4.21678768 C2.15672207,6.40786096 0.988327118,9.39930687 0.550961362,12.7004372 C0.133123099,15.8528588 0.236268314,17.9998703 0.236268314,17.9998703 C0.236268314,17.9998703 0.133123099,20.1466314 0.550961362,23.2993035 C0.988327118,26.6001834 2.15672207,29.5918797 4.2168725,31.782953 C6.40795727,33.8430926 9.39916852,35.0114814 12.7003161,35.4490952 C15.8530047,35.8666809 18.0000274,35.7637866 18.0000274,35.7637866 C18.0000274,35.7637866 20.1465495,35.8666809 23.2992381,35.4490952 C26.6003857,35.0114814 29.5918473,33.8430926 31.7826817,31.782953 C33.8433328,29.5918797 35.0117278,26.6001834 35.4490935,23.2993035 C35.8666814,20.1466314 35.7637866,17.9998703 35.7637866,17.9998703 C35.7637866,17.9998703 35.8666814,15.8528588 35.4490935,12.7004372 C35.0117278,9.39930687 33.8433328,6.40786096 31.7831824,4.21678768 Z" id="BG" fill="#F4F4F4"></path>
-            <path d="M20.221425,7.87165 L12.512425,7.87165 C10.475175,7.87165 8.823425,9.52365 8.823425,11.56065 L8.823425,23.36515 C8.823425,25.4019 10.475175,27.05365 12.512425,27.05365 L24.316925,27.05365 C26.354425,27.05365 28.005675,25.4019 28.005675,23.36515 L28.005675,15.43065 L20.221425,7.87165 Z" id="Fill-6" fill="#D4CEC9"></path>
-            <path d="M20.166225,7.818175 L20.166225,12.021675 C20.166225,14.059425 21.817975,15.710425 23.855225,15.710425 L28.293975,15.710425 L20.166225,7.818175 Z" id="Fill-8" fill="#705D51"></path>
-        </g>
-    </g>
-</svg>
+/* Reset y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #060913;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+/* Cabecera con efecto cristal */
+header {
+    background-color: rgba(6, 9, 19, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marca img {
+    height: 40px;
+    width: auto;
+    border-radius: 8px;
+}
+
+.marca span {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    background: linear-gradient(90deg, #38bdf8, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Portada Hero */
+.hero {
+    background: radial-gradient(circle at 75% 40%, rgba(59, 130, 246, 0.28), transparent 55%),
+                radial-gradient(circle at 20% 80%, rgba(168, 85, 247, 0.22), transparent 50%),
+                #060913;
+    padding: 70px 7%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-contenido {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.hero-texto h1 {
+    font-size: 3.4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.eslogan {
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(90deg, #38bdf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+}
+
+.descripcion {
+    color: #94a3b8;
+    font-size: 1.05rem;
+    margin-bottom: 32px;
+    max-width: 500px;
+}
+
+.botones-hero {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-principal {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-principal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(124, 58, 237, 0.55);
+}
+
+.btn-secundario {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-color: #38bdf8;
+}
+
+.hero-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-imagen img {
+    max-width: 390px;
+    width: 100%;
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(37, 99, 235, 0.35);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+/* Sección Diseño y Tarjetas */
+.seccion-diseno {
+    padding: 80px 7%;
+    background-color: #0b1120;
+}
+
+.encabezado-seccion {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px auto;
+}
+
+.encabezado-seccion h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.encabezado-seccion p {
+    color: #94a3b8;
+    font-size: 1.05rem;
+}
+
+.tarjetas-grid {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.tarjeta {
+    background-color: #111827;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    border-color: rgba(56, 189, 248, 0.5);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-info {
+    padding: 25px;
+}
+
+.tarjeta-info h3 {
+    font-size: 1.35rem;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.tarjeta-info p {
+    color: #cbd5e1;
+    font-size: 0.98rem;
+}
+
+/* Sección Vídeo */
+.seccion-video {
+    padding: 80px 7%;
+    background: radial-gradient(circle at center, rgba(37, 99, 235, 0.18), transparent 70%), #060913;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.contenedor-video {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.3), rgba(168, 85, 247, 0.3));
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+video {
+    width: 100%;
+    display: block;
+    border-radius: 14px;
+    background-color: #000000;
+}
+
+/* Pie de página */
+footer {
+    background-color: #04060d;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    text-align: center;
+    padding: 35px 20px;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.footer-marca {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #e2e8f0;
+    margin-bottom: 6px;
+}
+
+/* Adaptación a móvil */
+@media (max-width: 820px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-texto h1 {
+        font-size: 2.5rem;
+    }
+
+    .descripcion {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .botones-hero {
+        justify-content: center;
+    }
+
+    .tarjetas-grid {
+        grid-template-columns: 1fr;
+    }
+}
